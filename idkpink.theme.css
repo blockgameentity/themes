@@ -1,0 +1,200 @@
+/**
+* @name idkpink
+* @version 1.0.0
+* @description Based on NotAnotherAnimeTheme
+* @author desu
+*/
+@import url("https://puckzxz.github.io/NotAnotherAnimeTheme/build/v3/naat.v3.css");
+:root {
+/* Material UI */
+    --grey-400: #BDBDBD;
+    --grey-500: #9E9E9E;
+    --grey-600: #757575;
+    --grey-700: #616161;
+    --grey-750: #505050;
+    --grey-800: #424242;
+    --grey-850: #282828;
+    --grey-900: #212121;
+    --grey-950: #1E1E1E;
+    --grey-1000: #101010;
+
+    --red-50: #FCE4EC;
+    --red-100: #F8BBD0;
+    --red-200: #F48FB1;
+    --red-300: #F06292;
+    --red-400: #EC407A;
+    --red-500: #E91E63;
+/* ----------- */
+
+    --main-theme-color: var(--red-100);
+    --theme-transparency: var(--grey-900);
+    --home-icon-image: url('https://i.pinimg.com/736x/cd/c6/e0/cdc6e0d309a8584210fb2e21fac157a5.jpg');
+    --home-icon-image-zoom: 100%;
+    --home-icon-image-position: center center;
+
+    /* single column is 62px but we use 1px borders so it looks a lil better when you add like 2 more px */
+    --server-listing-width: 64px;
+    --font-size: 100%;
+    --mention-color: var(--background-mentioned);
+    --mention-sider: var(--grey-900);
+    --mention-hover-color: var(--background-mentioned-hover);
+    --category-hover-color: var(--red-200);
+    --unread-server-animation: none;
+    
+    --video-screen-button-background-color: var(--grey-800);
+    --video-screen-button-foreground-color: var(--red-100);
+    --video-screen-button-background-hovor-color: var(--grey-850);
+    --video-screen-button-foreground-hovor-color: var(--red-200);
+    
+    --member-listing-role-color: var(--grey-500);
+    
+    --small-user-popout-background-image: url('https://i.imgur.com/j1Z6HVc.jpg');
+    --small-user-popout-background-transparency: var(--red-100);
+    --small-user-popout-background-image-position: center;
+    
+    --big-user-popout-background-image: none;
+    --big-user-popout-background-transparency: none;
+    --big-user-popout-background-image-position: center;
+    
+    --code-markup-background-color: var(--grey-750);
+    --code-markup-border: 1px solid transparent;
+
+    --message-box-transparency: var(--grey-800);
+    --embed-background-transparency: var(--grey-800);
+    --message-hover-buttons-background: var(--grey-700);
+    --context-menu-transparency: var(--red-100);
+    --add-discover-icon-transparency: var(--red-100);
+    --add-discover-icon-color: var(--grey-900);
+
+    --channel-limit-count-color: var(--red-50);
+    --channel-limit-background-left: var(--red-200);
+    --channel-limit-background-right: var(--red-300);
+
+    --scrollbar-color: var(--red-200);
+
+    --unread-message-divider-color: var(--scrollbar-color);
+    --unread-message-divider-font-color: #ffffff;
+
+    --new-messages-bar-background-color: var(--grey-900);
+    --new-messages-bar-font-color: #ffffff;
+
+    --emoji-menu-background-color: var(--grey-900);
+    --emoji-menu-sider-background-color: var(--grey-850);
+    --emoji-menu-server-header-background-color: var(--grey-900);
+    --emoji-menu-bottom-bar-background-color: var(--grey-900);
+    --emoji-menu-search-bar-background-color: var(--grey-800);
+
+    --message-search-menu-background-color: var(--grey-900);
+    --message-search-container-background-color: var(--grey-850);
+    --message-search-result-background-color: var(--grey-900);
+
+    --text-voice-channel-color: var(--grey-500);
+    --text-voice-channel-hover-color: #DCDDDEFF;
+    --text-voice-channel-selected-text-color: var(--red-100);
+
+    --unread-text-channel-color: #ffffff;
+    --unread-text-channel-bubble-color: var(--red-100);
+
+    --folder-background-color: var(--grey-800);
+    --expanded-folder-background-color: var(--grey-800);
+
+    --reaction-emoji-background-color: var(--grey-900);
+    --reaction-emoji-border-color: 1px solid transparent;
+    --reaction-emoji-hover-background-color: var(--red-100);
+    --reaction-emoji-hover-border-color: var(--red-100);
+
+    --searchBar-color: var(--grey-1000);
+}
+
+/* we can use ^= here as well but you never know if discord will add smth stupid that also starts with total_ and ruins it all */ 
+.total__260e1:after {
+    border-top: 20px solid var(--channel-limit-background-left);
+    border-right: 8px solid var(--channel-limit-background-right);
+}
+
+.item_f9d377 {
+    border: 0px;
+}
+
+[class^="searchBar_"] {
+    background-color: var(--searchBar-color);
+}
+/* the "Find or start a conversation" search bar */
+.searchBar__35e86 {
+  border: 1px solid #333;
+}
+
+/* quick switcher when pressing f1 */
+[class^="quickswitcher_"] {
+  background-color: var(--grey-950);
+}
+[class^="quickswitcher_"] > [aria-label="Results"] {
+  background-color: var(--grey-850);
+}
+.scroller_ac6cb0 {
+  color: var(--main-theme-color);
+}
+
+/* fix message hover color */
+.theme-dark .message__5126c.selected__5126c, .theme-dark.mouse-mode.full-motion .message__5126c:hover {
+  background: var(--grey-900) !important;
+}
+
+/* fix color on the friends search bar tab */
+.inner_a45028 {
+  background: var(--searchBar-color) !important;
+}
+
+[class^="chatContent_"] {
+    background: var(--grey-850) !important;
+}
+
+[class^="peopleColumn_"] {
+    background-color: var(--grey-850);
+}
+
+.callContainer_cb9592 {
+    background-color: var(--grey-1000);
+}
+
+.scroller__750f5, .searchResultsWrap__9f374 {
+    background-color: var(--grey-1000) !important;
+}
+
+/* the 1px borders for both sidebar and profile popout at the bottom left */
+[aria-label="Servers sidebar"] {
+    border-right: 1px solid #333;
+}
+
+/* idfk this border was for the second sidebar thingy oh my god please discord why the fuck do you have to make this such a pain at least make the css shit more generic */
+.scroller__99e7c .thin__99f8c .scrollerBase__99f8c .fade__99f8c, div.sidebar_c48ade > section > div.wrapper_e131a9 > div, [data-list-id="private-channels-uid_42"] {
+  border-right: 1px solid #333;
+}
+
+div[class^="sidebar_"] > section > div[class^="wrapper_"] {
+  border-bottom: 1px solid #333;
+}
+
+/* when youre in dm and where all the buttons are e.g. call, cam, pin msgs etc. */
+.subtitleContainer_f75fb0 {
+  border-bottom: 1px solid #333;
+}
+
+/* account profile */
+
+.background_b61fcc {
+    background-color: var(--grey-1000);
+}
+
+.accountProfileCard__22589 {
+    background-color: var(--grey-900);
+}
+
+.sidebarRegion__60457 {
+    background-color: var(--grey-1000);
+}
+
+/* server hover thing */
+.item__58105 {
+  border: 0;
+}

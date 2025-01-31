@@ -2,7 +2,7 @@
 
 # Discord
 
-WIP
+idkpink is based on [NotAnotherAnimeTheme](https://github.com/puckzxz/NotAnotherAnimeTheme) but heavily tweaked. It's still very much a WIP and needs some code cleaning as well as fixing up some of the colors on stuff since Discord has broke a lot of the hardcoded CSS classes since I last took a look at this theme.
 
 # Spotify
 

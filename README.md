@@ -12,3 +12,4 @@ I used red-100 and red-400 from https://materialui.co/colors and then I changed 
 
 TODO:
 fix lyrics page (the font is way too small)
+space out the timestamp texts properly so that the wavebar plugin i use doesnt look out of place
